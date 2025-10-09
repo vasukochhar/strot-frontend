@@ -121,7 +121,7 @@ export function LandingPage({
       {/* Hero Section - Fixed responsive text and container */}
       <ScrollAnimatedSection animation="fadeUp">
         <div className="bg-purple-100">
-          <section className="relative py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-background via-background to-primary/5">
+          <section className="h-screen relative py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50/50 via-background to-purple-50/30 flex items-center">
             <div className="max-w-7xl mx-auto text-center">
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -529,7 +529,7 @@ export function LandingPage({
 
       {/* Testimonials */}
       <ScrollAnimatedSection animation="fadeUp">
-        <section className="py-12 sm:py-16 lg:py-10 px-4 sm:px-6 lg:px-8 bg-muted">
+        <section className="py-12 sm:py-16 lg:py-10 px-4 sm:px-6 lg:px-8 bg-muted bg-opacity-95">
           <div className="flex justify-center">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-background rounded-full shadow-sm border mb-6 group hover:shadow-lg transition-all duration-300">
               <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
