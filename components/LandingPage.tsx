@@ -500,7 +500,7 @@ export function LandingPage({
                       className="text-center group cursor-pointer"
                     >
                       <div
-                        className={`relative w-20 h-20 mx-auto mb-3 rounded-2xl p-0.5 shadow-lg bg-gradient-to-br ${stat.color} group-hover:scale-110 transition-transform duration-500`}
+                        className={`relative w-20 h-20 mx-auto mb-3 rounded-2xl p-0.5 shadow-lg bg-gradient-to-br ${stat.color} group-hover:scale-110 group-hover:rotate-6 transition-transform duration-500`}
                       >
                         <div className="w-full h-full bg-background rounded-2xl flex items-center justify-center relative overflow-hidden">
                           <Icon className="w-8 h-8 text-foreground relative z-10 group-hover:scale-110 transition-transform duration-500" />
@@ -1042,11 +1042,11 @@ export function LandingPage({
                 {FAQS.map((faq, index) => (
                   <div
                     key={index}
-                    className="rounded-lg border text-card-foreground shadow-sm overflow-hidden bg-background border-black"
+                    className="rounded-lg border text-card-foreground shadow-sm overflow-hidden bg-background "
                   >
                     <button
                       onClick={() => toggleFAQ(index)}
-                      className="w-full p-6 text-left flex items-center justify-between hover:bg-muted/50 transition-colors duration-200 "
+                      className="w-full p-6 text-left flex items-center justify-between hover:bg-muted/50 transition-colors duration-200 border-t "
                     >
                       <h3 className="font-medium pr-4 text-foreground text-2xl">
                         {faq.question}
@@ -1058,7 +1058,7 @@ export function LandingPage({
                       />
                     </button>
                     {openIndex === index && (
-                      <div className="p-6 pt-0 text-xl border-t border-black flex items-center h-32">
+                      <div className="p-6 pt-0 text-xl border-t flex items-center h-32">
                         {faq.answer}
                       </div>
                     )}
