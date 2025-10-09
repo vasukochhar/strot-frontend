@@ -41,7 +41,7 @@ export function UniversalNavBar({ currentPage, onNavigate, onGetStarted, onSignI
       className="sticky top-0 z-50 backdrop-blur-lg bg-background/95 border-b border-border"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <div className="flex items-center">
             <button 
@@ -56,7 +56,7 @@ export function UniversalNavBar({ currentPage, onNavigate, onGetStarted, onSignI
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-1">
+          <nav className="hidden md:flex items-center space-x-1 text-gray-500">
             {NAVIGATION_ITEMS.map((item) => {
               const isActive = currentPage === item.href || 
                                (item.href === 'landing' && (currentPage === 'home' || currentPage === ''));
@@ -64,11 +64,11 @@ export function UniversalNavBar({ currentPage, onNavigate, onGetStarted, onSignI
                 <Button
                   key={item.href}
                   variant={isActive ? "default" : "ghost"}
-                  size="sm"
+                  size="default"
                   onClick={() => onNavigate(item.href)}
-                  className="flex items-center space-x-2"
+                  className="flex items-center space-x-2 rounded-full py-6 px-5"
                 >
-                  <item.icon className="w-4 h-4" />
+                  <item.icon className="w-5 h-5" />
                   <span>{item.label}</span>
                 </Button>
               );
@@ -77,10 +77,12 @@ export function UniversalNavBar({ currentPage, onNavigate, onGetStarted, onSignI
 
           {/* Desktop Action Buttons */}
           <div className="hidden md:flex items-center space-x-3">
-            <Button variant="outline" onClick={onSignIn || (() => onNavigate('login'))}>
+            <Button size="default" variant="outline" onClick={onSignIn || (() => onNavigate('login'))}>
               Sign In
             </Button>
-            <Button onClick={onGetStarted || (() => onNavigate('signup'))} className="bg-gradient-to-r from-primary to-chart-1 hover:opacity-90">
+            <Button 
+            onClick={onGetStarted || (() => onNavigate('signup'))} className="hover:opacity-90"
+            >
               Get Started
             </Button>
           </div>
